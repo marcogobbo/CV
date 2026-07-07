@@ -3,9 +3,11 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage{longtable}
-
+\usepackage{enumitem}
+\newlist{cvsublist}{itemize}{1}
+\setlist[cvsublist]{leftmargin=1.1cm, label=$\circ$, itemsep=0.15em, topsep=0.15em, parsep=0pt}
 \moderncvstyle{banking}
-\moderncvcolor{blue}
+\moderncvcolor{black}
 \usepackage[sfdefault,lf]{carlito}
 
 \name{Marco}{Gobbo}
@@ -13,117 +15,144 @@
 
 \begin{document}
   \makecvtitle
-  
-  \cvitem{}{
-    \emph{
-      \vspace{-1cm} \\
-      $\quad$ PhD student in Physics, focusing on superconducting qubit design and simulation. \\
-      Research interests include superconducting quantum circuits, quantum sensing, quantum computing, dark-matter and machine-learning applications.
-    }
-  }
 
-  \section{General}
-  \cvitem{Last update}{March 30, 2026}
-  \cvitem{Address}{Università degli Studi di Milano-Bicocca, Piazza della Scienza 3, 20126 Milano, Italia}
-  %\cvitem{Office}{Building: U2, Floor: 4, Room: 4035}
-  %\cvitem{Email}{\href{mailto:marco.gobbo@mib.infn.it}{marco.gobbo@mib.infn.it}}
+  \begin{minipage}[t]{0.48\linewidth}
+    \section{Personal information}
+    \cvitem{Full name}{Marco Gobbo}
+    \cvitem{Date of birth}{March 2nd, 1998}
+    \cvitem{Nationality}{Italian}
+  \end{minipage}
+  \hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \section{Researcher IDs}
+    \cvitem{ORCID}{\href{https://orcid.org/0000-0001-5543-9190}{0000-0001-5543-9190}}
+    \cvitem{Scopus ID}{\href{https://www.scopus.com/authid/detail.uri?authorId=58739291800}{58739291800}}
+  \end{minipage}
 
   \section{Education}
 
-  \cventry{Nov 2023 - Current}{PhD in Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
-    \begin{tabular}{rcl}
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Tutor}}: M. Faverzani \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Supervisors}}: A. Nucciotti, E. Ferri, M. Borghesi \\
-    \end{tabular}
+  \cventry{Nov 2023 -- present}{PhD in Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
+    \begin{cvsublist}
+      \item Tutor: M. Faverzani
+      \item Supervisors: A. Nucciotti, E. Ferri, M. Borghesi
+    \end{cvsublist}
   }
 
-  \cventry{Oct 2021 - Oct 2023}{Master of Science in Physics, Major in Quantum Technologies and Particle Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
-    \begin{tabular}{rcl}
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Thesis}}: Development of compact, switchable and cryogenic low-energy electron \\
-      & &\qquad\qquad and X-ray sources for LTD characterization \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Supervisor}}: A. Nucciotti \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Final degree grade}}: 110/110 with distinction ("cum laude") (GPA 4.00) \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Average class grade}}: 30/30 with 10/11 distinctions ("cum laude") \\
-    \end{tabular}
+  \cventry{Oct 2021 -- Oct 2023}{Master of Science in Physics, Major in Quantum Technologies and Particle Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
+    \begin{cvsublist}
+      \item Thesis: \textit{Development of compact, switchable and cryogenic low-energy electron and X-ray sources for LTD characterization}
+      \item Supervisor: A. Nucciotti
+      \item Final degree grade: 110/110 with distinction ("cum laude") (GPA 4.00)
+      \item Average class grade: 30/30 with 10/11 distinctions ("cum laude")
+    \end{cvsublist}
   }
 
-  \cventry{Oct 2017 - Feb 2022}{Bachelor of Science in Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
-    \begin{tabular}{rcl}
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Thesis}}: Analysis of Bell inequalities on IBM quantum computer: the BARBEQuE experiment\\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Supervisors}}: A. Giachero, P. Solinas \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Final degree grade}}: 105/110 (GPA 3.51) \\
-      &\hspace{0.4cm} &$\circ\;\;${\textit{Average class grade}}: 27.17/30 \\
-    \end{tabular}
+  \cventry{Oct 2017 -- Feb 2022}{Bachelor of Science in Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
+    \begin{cvsublist}
+    \item Thesis: \textit{Analysis of Bell inequalities on IBM quantum computer: the BARBEQuE experiment}
+      \item Supervisors: A. Giachero, P. Solinas
+      \item Final degree grade: 105/110 (GPA 3.51)
+      \item Average class grade: 27.17/30
+    \end{cvsublist}
   }
 
-  \section{Visiting Research Fellowship}
+  \section{Fellowships}
 
-  \cventry{Nov 2024 - Apr 2025}{Andersen Lab}{QuTech, TU Delft}{Delft, The Netherlands}{}{}
-  %{The project aimed to improve fluxonium qubits by replacing the conventional Josephson junction array (JJA) in the superinductor with a granular aluminum (grAl) nanowire. GrAl offers high kinetic inductance in a compact geometry while maintaining low nonlinearity and quality factors comparable to the state of the art. I designed and characterized lumped LC resonators with grAl inductors to ensure high-quality factors and minimal nonlinearity. Once validated, a chip was fabricated with three fluxonium qubits using JJAs and three with grAl nanowires. Measurements aimed to demonstrate improved dephasing time in the latter due to their compact geometry.}
+  \cventry{Nov 2024 -- Apr 2025}{Visiting Researcher}{Andersen Lab, QuTech -- TU Delft}{Delft, The Netherlands}{}{
+    Visiting research period co-funded by the Doctoral School of the University of Milano-Bicocca and the Erasmus+ Traineeship programme. Project: \emph{``Development of novel superconducting qubits''}.
+  }
+
+  \section{Teaching activities}
+  \vspace{0.1cm}
+  \cvitemwithcomment{}{\textbf{Tutor}: \textit{Percorsi abilitanti III edizione (FIS/01)}}{2025 -- 2026}\vspace{-0.1cm}
+  \cvitemwithcomment{}{Formazione Insegnanti, University of Milano-Bicocca}{}\vspace{-0.1cm}
+  \vspace{0.1cm}
+  \cvitemwithcomment{}{\textbf{Tutor}: \textit{Preparazione di esperienze didattiche (FIS/08)}}{2025 -- 2026}\vspace{-0.1cm}
+  \cvitemwithcomment{}{Mathematics MSc, University of Milano-Bicocca}{}\vspace{-0.1cm}
+
+  \vspace{0.25cm}
+  \cvitemwithcomment{}{\textbf{Student supervision}}{2024 -- present}\vspace{-0.1cm}
+  \cvitem{}{Co-advisor of \textbf{five} Master’s students, supporting their activities as well as thesis writing.}
+
+  \section{Research collaborations}
+  \cvitemwithcomment{QUART\&T}{national project funded by INFN, CSN5}{2025 -- present}
+  \cvitemwithcomment{Qub-IT}{national project funded by INFN, CSN5}{2023 -- 2024}
+
+  \section{Metrics}
+  \cvitem{Publications}{7 publications in peer-reviewed international journals, with 12 citations.}
+  \cvitem{h-index}{2}
+
+  \section{Research activities}
+
+  \cvitem{}{
+    Placeholder
+  }
+
+  \vspace{0.2cm}
+  \textcolor{color1}{\textbf{Axions}}
+  \vspace{-0.1cm}
+
+  \cvitem{}{
+    Placeholder
+  }
+
+  \vspace{0.2cm}
+  \textcolor{color1}{\textbf{Quantum Computing}}
+  \vspace{-0.1cm}
+
+  \cvitem{}{
+    Placeholder
+  }
 
   \section{Skills}
 
-  \cvitem{Programming languages}{C, C++, Python}
-  \cvitem{Web development}{HTML, CSS, Javascript}
-  \cvitem{Tools}{git, GitHub, LaTeX, Adobe Illustrator, Autodesk Inventor, Ansys}
-  \cvitem{Languages}{Italian (native), English (B2)}
-
-  \section{Tutoring}
-  \vspace{0.1cm}
-  \cvitemwithcomment{}{\hspace{0.4cm}$\circ\;$ \textit{Preparation of Didactic Experiences}}{2025-2026}\vspace{-0.1cm}
-  \cvitemwithcomment{}{\hspace{0.4cm}$\phantom{\circ}\;$ Mathematics MSc, University of Milano-Bicocca.}{}\vspace{-0.1cm}
+  \begin{minipage}[t]{0.48\linewidth}
+    \cvitem{Languages}{Italian (native), English (B2)}
+    \cvitem{Programming}{Python, C, C++, Bash, TeX}
+    \cvitem{Web development}{HTML, CSS, JavaScript}
+    \cvitem{DevOps and VCS}{Git, GitHub, GitLab, CI/CD pipelines, Docker}
+    \cvitem{Quantum libraries}{Quantum Metal (formerly Qiskit Metal), scQubits, QuTiP}
+  \end{minipage}
+  \hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \cvitem{Modeling and simulation}{Autodesk Inventor, KLayout, Ansys HFSS, Ansys Q3D}
+    \cvitem{Cryogenics and vacuum}{Quantum Design (formerly Oxford Instruments), membrane, turbo, and scroll pumps, leak detectors}
+    \cvitem{Packaging}{Cleaning, gluing, wire bonding, soldering}
+  \end{minipage}
 
   \section{Publications}
-  \textcolor{color1}{\textbf{Submitted papers:}}
+  \textcolor{color1}{\textbf{Journal papers:}}
   \vspace{-0.5cm}
 
   \cvitem{}{\small\hspace{-1cm}
     \begin{longtable}{rp{0.3cm}p{15.8cm}}
-      \textbf{5.} & & \textit{Phenomenological Modeling of the $^{163}\mathrm{Ho}$ Calorimetric Electron Capture Spectrum from the HOLMES Experiment}.
+      \textbf{4.} & & \textit{Phenomenological Modeling of the $^{163}\mathrm{Ho}$ Calorimetric Electron Capture Spectrum from the HOLMES Experiment}.
       \newline{}
-      F. Ahrens, et al. (48 authors incl. \textbf{M. Gobbo}).
+      Ahrens F., et al. (48 authors incl. \textbf{Gobbo M.}).
       \newline{}
+      \href{https://doi.org/10.1007/JHEP03(2026)215}{Journal of High Energy Physics, 2026, 2026(3), 215}.
       \href{https://doi.org/10.48550/arXiv.2507.09240}{arXiv:2507.09240 [nucl-ex]}.
       \vspace{0.09cm}\\
       %
-      \textbf{4.} & & \textit{Impact of embedded $^{163}\mathrm{Ho}$ on the performance of the transition-edge sensor microcalorimeters of the HOLMES experiment}.
+      \textbf{3.} & & \textit{Most Stringent Bound on Electron Neutrino Mass Obtained with a Scalable Low-Temperature Microcalorimeter Array}.
       \newline{}
-      D. Bennet, et al. (22 authors incl. \textbf{M. Gobbo}).
+      Alpert B.K., et al. (39 authors incl. \textbf{Gobbo M.}).
       \newline{}
-      \href{https://doi.org/10.48550/arXiv.2506.13665}{arXiv:2506.13665 [physics.ins-det]}.
-      \vspace{0.09cm}\\
-      %
-      \textbf{3.} & & \textit{Most stringent bound on electron neutrino mass obtained with a scalable low temperature microcalorimeter array}.
-      \newline{}
-      B. K. Alpert, et al. (39 authors incl. \textbf{M. Gobbo}).
-      \newline{}
+      \href{https://doi.org/10.1103/s9vl-7n24}{Physical Review Letters, 2025, 135(14), 141801}.
       \href{https://doi.org/10.48550/arXiv.2503.19920}{arXiv:2503.19920 [hep-ex]}.
       \vspace{0.09cm}\\
       %
-      \textbf{2.} & & \textit{Qibocal: an open-source framework for calibration of self-hosted quantum devices}.
+      \textbf{2.} & & \textit{Impact of embedded $^{163}\mathrm{Ho}$ on the performance of the transition-edge sensor microcalorimeters of the HOLMES experiment}.
       \newline{}
-      A. Pasquale, et al. (19 authors incl. \textbf{M. Gobbo}).
+      Bennet D., et al. (22 authors incl. \textbf{Gobbo M.}).
       \newline{}
-      \href{https://doi.org/10.48550/arXiv.2410.00101}{arXiv:2410.00101 [quant-ph]}.
+      \href{https://doi.org/10.1140/epjc/s10052-025-14814-6}{European Physical Journal C, 2025, 85(9), 1087}.
+      \href{https://doi.org/10.48550/arXiv.2506.13665}{arXiv:2506.13665 [physics.ins-det]}.
       \vspace{0.09cm}\\
       %
-      \textbf{1.} & & \textit{Transmon qubit modeling and characterization for Dark Matter search}.
-      \newline{}
-      R. Moretti, et al. (24 authors incl. \textbf{M. Gobbo}).
-      \newline{}
-      \href{https://doi.org/10.48550/arXiv.2409.05988}{arXiv:2409.05988 [quant-ph]}.
-      \vspace{0.09cm}\\
-    \end{longtable}
-  }
-
-  \textcolor{color1}{\textbf{Papers:}}
-  \vspace{-0.5cm}
-
-  \cvitem{}{\small\hspace{-1cm}
-    \begin{longtable}{rp{0.3cm}p{15.8cm}}
       \textbf{1.} & & \textit{A graduate laboratory experiment to set up a photon-counting detector using MKIDs}.
       \newline{}
-      P. Campana, R. Carobene, E. Cipelli, \textbf{M. Gobbo}, A. Perego, D. Vertemati.
+      Campana P., et al. (6 authors incl. \textbf{Gobbo M.}).
       \newline{}
       \href{https://doi.org/10.1088/1361-6404/ad4e1e}{European Journal of Physics, 2024, 45(4), 045802}.
       \href{https://doi.org/10.48550/arXiv.2311.08295}{arXiv:2311.08295 [quant-ph]}.
@@ -136,9 +165,24 @@
 
   \cvitem{}{\small\hspace{-1cm}
     \begin{longtable}{rp{0.3cm}p{15.8cm}}
+      \textbf{3.} & & \textit{Enhancing axion searches with quantum coincidence in superconducting qubits}.
+      \newline{}
+      Komnang, A.S. Piedjou, et al. (19 authors incl. \textbf{Gobbo M.}).
+      \newline{}
+      \href{https://doi.org/10.1393/ncc/i2026-26077-4}{Nuovo Cimento della Societa Italiana di Fisica C, 2026, 49(1-2), 77}.
+      \vspace{0.09cm}\\
+      %
+      \textbf{2.} & & \textit{Transmon Qubit Modeling and Characterization for Dark Matter Search}.
+      \newline{}
+      Moretti R., et al. (24 authors incl. \textbf{Gobbo M.}).
+      \newline{}
+      \href{https://doi.org/10.1109/TQE.2025.3633176}{IEEE Transactions on Quantum Engineering, 2026, 7, 3500108}.
+      \href{https://doi.org/10.48550/arXiv.2409.05988}{arXiv:2409.05988 [quant-ph]}.
+      \vspace{0.09cm}\\
+      %
       \textbf{1.} & & \textit{Broadband parametric amplification in DARTWARS}.
       \newline{}
-      M. Faverzani, et al. (50 authors incl. \textbf{M. Gobbo}).
+      Faverzani M., et al. (50 authors incl. \textbf{Gobbo M.}).
       \newline{}
       \href{https://doi.org/10.1007/s10909-024-03119-9}{Journal of Low Temperature Physics, 2024, 216(1-2), pp. 156–164}.
       \href{https://doi.org/10.48550/arXiv.2402.12045}{arXiv:2402.12045 [quant-ph]}.
@@ -146,43 +190,63 @@
     \end{longtable}
   }
 
-\section{Presentations}
-\textcolor{color1}{\textbf{Talks:}}
-\vspace{-0.5cm}
+  \textcolor{color1}{\textbf{Preprints (submitted):}}
+  \vspace{-0.5cm}
 
-\cvitem{}{\small\hspace{-1cm}
-  \begin{longtable}{rp{0.3cm}p{15.8cm}}
-    %
-    \textbf{2.} & & \textit{Coherent states detection for light dark matter searches using multi-qubit sensor}.
-    \newline{}
-    Secondo Congresso Nazionale NQSTI, Rome, Italy, Feb 5-7, 2025. 
-    \vspace{0.05cm}\\
-    %
-    \textbf{1.} & & \textit{Toward design and simulation of superconducting transmon qubits for quantum sensing and computing}.
-    \newline{}
-    Quantum Science, Innovation and Technology, Modica, Italy, Sep 8-13, 2024.
-    \vspace{0.05cm}\\
-    %
-  \end{longtable}
-}
+  \cvitem{}{\small\hspace{-1cm}
+    \begin{longtable}{rp{0.3cm}p{15.8cm}}
+      \textbf{2.} & & \textit{Achieving speedup in Dark Matter search experiments with a transmon-based NISQ algorithm}.
+      \newline{}
+      Moretti R., et al. (12 authors incl. \textbf{Gobbo M.}).
+      \newline{}
+      \href{https://doi.org/10.48550/arXiv.2603.03157}{arXiv:2603.03157 [quant-ph]}.
+      \vspace{0.09cm}\\
+      \textbf{1.} & & \textit{Qibocal: an open-source framework for calibration of self-hosted quantum devices}.
+      \newline{}
+      Pasquale A., et al. (19 authors incl. \textbf{Gobbo M.}).
+      \newline{}
+      \href{https://doi.org/10.48550/arXiv.2410.00101}{arXiv:2410.00101 [quant-ph]}.
+      \vspace{0.09cm}\\
+    \end{longtable}
+  }
 
-\textcolor{color1}{\textbf{Posters:}}
-\vspace{-0.5cm}
+  \section{Presentations}
+  \textcolor{color1}{\textbf{Talks:}}
+  \vspace{-0.5cm}
 
-\cvitem{}{\small\hspace{-1cm}
-  \begin{longtable}{rp{0.3cm}p{15.8cm}}
-    %
-    \textbf{2.} & & \textit{Coherent states detection for light dark matter searches using multi-qubit sensor}.
-    \newline{}
-    Superconducting Qubits and Algorithms, Delft, The Netherlands, Aug 25-28, 2025. 
-    \vspace{0.05cm}\\
-    %
-    \textbf{1.} & & \textit{Simulations of effective Hamiltonians to study the effects of non-computational levels of two coupled qubits via a cavity bus}.
-    \newline{}
-    Quantum Science Generation, Trento, Italy, May 6-10, 2025. 
-    \vspace{0.05cm}\\
-    %
-  \end{longtable}
-}
+  \cvitem{}{\small\hspace{-1cm}
+    \begin{longtable}{rp{0.3cm}p{15.8cm}}
+      %
+      \textbf{2.} & & \textit{Coherent states detection for light dark matter searches using multi-qubit sensor}.
+      \newline{}
+      Secondo Congresso Nazionale NQSTI, Rome, Italy, Feb 5-7, 2025.
+      \vspace{0.05cm}\\
+      %
+      \textbf{1.} & & \textit{Toward design and simulation of superconducting transmon qubits for quantum sensing and computing}.
+      \newline{}
+      Quantum Science, Innovation and Technology, Modica, Italy, Sep 8-13, 2024.
+      \vspace{0.05cm}\\
+      %
+    \end{longtable}
+  }
+
+  \textcolor{color1}{\textbf{Posters:}}
+  \vspace{-0.5cm}
+
+  \cvitem{}{\small\hspace{-1cm}
+    \begin{longtable}{rp{0.3cm}p{15.8cm}}
+      %
+      \textbf{2.} & & \textit{Coherent states detection for light dark matter searches using multi-qubit sensor}.
+      \newline{}
+      Superconducting Qubits and Algorithms, Delft, The Netherlands, Aug 25-28, 2025.
+      \vspace{0.05cm}\\
+      %
+      \textbf{1.} & & \textit{Simulations of effective Hamiltonians to study the effects of non-computational levels of two coupled qubits via a cavity bus}.
+      \newline{}
+      Quantum Science Generation, Trento, Italy, May 6-10, 2025.
+      \vspace{0.05cm}\\
+      %
+    \end{longtable}
+  }
 
 \end{document}
