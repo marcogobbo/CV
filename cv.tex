@@ -1,6 +1,6 @@
 \documentclass[a4paper]{moderncv}
 \usepackage[margin=2cm]{geometry}
-
+\usepackage{datetime2}
 \usepackage[utf8]{inputenc}
 \usepackage{longtable}
 \usepackage{enumitem}
@@ -9,7 +9,13 @@
 \moderncvstyle{banking}
 \moderncvcolor{black}
 \usepackage[sfdefault,lf]{carlito}
-
+\newcommand{\monthyear}{%
+  \ifcase\month\or
+    January\or February\or March\or April\or May\or June\or
+    July\or August\or September\or October\or November\or December
+  \fi
+  \space\number\year
+}
 \name{Marco}{Gobbo}
 \title{Curriculum Vitae}
 
@@ -34,7 +40,7 @@
 
   \section{Education}
 
-  \cventry{Nov 2023 -- present}{PhD in Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
+  \cventry{Nov 2023 -- present}{PhD in Physics and Astronomy}{University of Milano-Bicocca}{Milan, Italy}{}{
     \begin{cvsublist}
       \item Tutor: M. Faverzani
       \item Supervisor: A. Nucciotti
@@ -43,7 +49,7 @@
 
   \cventry{Oct 2021 -- Oct 2023}{Master of Science in Physics, Major in Quantum Technologies and Particle Physics}{University of Milano-Bicocca}{Milan, Italy}{}{
     \begin{cvsublist}
-      \item Thesis: \textit{Development of compact, switchable and cryogenic low-energy electron and X-ray sources for LTD characterization}
+    \item Thesis: \parbox[t]{0.65\textwidth}{\textit{Development of compact, switchable and cryogenic low-energy electron\\and X-ray sources for LTD characterization}}
       \item Supervisor: A. Nucciotti
       \item Final degree grade: 110/110 with distinction ("cum laude") (GPA 4.00)
       \item Average class grade: 30/30 with 10/11 distinctions ("cum laude")
@@ -62,7 +68,7 @@
   \section{Fellowships}
 
   \cventry{Nov 2024 -- Apr 2025}{Visiting Researcher}{Andersen Lab, QuTech -- TU Delft}{Delft, The Netherlands}{}{
-    Visiting research period co-funded by the Doctoral School of the University of Milano-Bicocca and the Erasmus+ Traineeship programme. Project: \emph{``Development of novel superconducting qubits''}.
+    \parbox[t]{0.8\textwidth}{Visiting research period co-funded by the Doctoral School of the University of Milano-Bicocca and the Erasmus+ Traineeship programme. Project: \emph{``Development of novel superconducting qubits''}.}
   }
 
   \section{Teaching activities}
@@ -79,32 +85,28 @@
 
   \section{Research collaborations}
   \cvitemwithcomment{QUART\&T}{national project funded by INFN, CSN5}{2025 -- present}
+  \cvitemwithcomment{HOLMES}{\parbox[t]{0.55\textwidth}{international experiment funded by ERC Advanced Grant Agreement No.~340321, co-funded by INFN, CSN2}}{2023 -- present}
   \cvitemwithcomment{Qub-IT}{national project funded by INFN, CSN5}{2023 -- 2024}
-  \newpage
   \section{Metrics}
-  \cvitem{Publications}{7 publications in peer-reviewed international journals, with 12 citations.}
+
+  \cvitem{Publications}{7 publications in peer-reviewed international journals, with 14 citations}
   \cvitem{h-index}{2}
+  {\scriptsize Source: Scopus, \monthyear}
 
-  %\section{Research activities}
+  \section{Research activities}
 
-  %\cvitem{}{
-  %  Placeholder
-  %}
-  %\vspace{0.2cm}
-  %\textcolor{color1}{\textbf{Axions}}
-  %\vspace{-0.1cm}
-  %
-  %\cvitem{}{
-  %  Placeholder
-  %}
+  \subsection{Quantum Technologies}
+  \cvitem{Single microwave photon detectors}
+  {Motivated by axion dark matter searches in the GHz frequency range, I designed a single microwave photon detector based on a superconducting transmon qubit. This activity was initially carried out within the Qub-IT project and is currently being continued within QUART\&T, where it represents one of the project objectives. In post-inflationary scenarios, axions could account for the entire observed dark matter density, while conventional linear amplifiers are limited by the Standard Quantum Limit (SQL), which reduces the achievable scan rate at higher frequencies. Photon counting can overcome this limitation. I therefore chose the transmon platform to adapt technology developed for quantum computing to single-photon detection. I engineered the target Hamiltonian through FEM electromagnetic simulations and optimized the device parameters. Alongside the device design, I developed a theoretical framework based on the Scattering-Lindblad-Hamiltonian (SLH) formalism for cascaded quantum systems, allowing me to propagate an incoming classical or quantum mode through the detector and characterize the corresponding output mode. The chips were fabricated at NIST facilities in Colorado, USA. I prepared the complete sample package for cryogenic measurements, including the analysis of the electromagnetic modes of a previously designed sample holder and their coupling to the qubit and resonator modes, followed by chip mounting and wire bonding. I then set up the dilution refrigerator for full device characterization, designing the cryogenic wiring end to end: thermalization, attenuation and filtering, shielding, cooling-power budget, and complete RF and DC signal routing.}
+  \vspace{0.05cm}
+  \cvitem{Fluxonium qubits with granular aluminum}
+{In the Andersen Lab at QuTech, I designed a chip hosting LC resonators whose inductance is provided by the kinetic inductance of a granular aluminum film. The goal was to determine whether this material could support quality factors of order $10^6$ and therefore be suitable as the superinductor of a fluxonium qubit. Replacing the conventional Josephson junction array with a granular aluminum nanowire provides higher linearity, tolerance to larger readout powers, and a smaller loop around the single junction, reducing the device sensitivity to magnetic fields and the associated dephasing. The resonators were fabricated and measured, and the extracted quality factors confirmed the values reported in the literature. Based on these results, I designed a second chip containing two families of fluxonium qubits: a conventional Josephson junction array design used as a reference, and a granular aluminum design. I placed both types on the same chip so that their comparison would not be affected by differences between fabrication runs or cooldowns. This required a detailed study of both the device parameters and the geometrical layout.}
+  \vspace{0.05cm}
+  \cvitem{Traveling Wave Parametric Amplifiers}
+  {I optimized the readout chain of transmon qubit chips by characterizing two commercial Josephson Traveling Wave Parametric Amplifiers (JTWPAs) based on different mixing mechanisms: a three-wave-mixing device and a reversed-Kerr device operating in four-wave mixing, whose amplification band can be tuned in situ through the pump parameters. Since quantum-limited amplification is essential for high-fidelity dispersive readout, I assembled the RF setup and systematically tuned the DC bias, pump frequency, and pump power to optimize gain, signal-to-noise ratio, and readout fidelity, settling on a different working point for each measurement rather than a single nominal one.}
 
-  %\vspace{0.2cm}
-  %\textcolor{color1}{\textbf{Quantum Computing}}
-  %\vspace{-0.1cm}
-
-  %\cvitem{}{
-  %  Placeholder
-  %}
+  \subsection{Neutrino}
+  \cvitem{Neutrino mass}{During my Master's thesis, I developed compact, switchable, cryogenic low-energy electron and X-ray sources for the characterization and calibration of low-temperature detectors (LTDs) within the HOLMES experiment. The work included electrostatic simulations performed with Kassiopeia and the development of a room-temperature prototype to assess the source quantum efficiency and overall feasibility. I also contributed to the analysis of the first data acquired with a $^{163}$Ho-implanted detector. I am currently an active member of the HOLMES collaboration and contribute to the experimental activities, including detector setup, cryogenic measurements, and system characterization.}
 
   \section{Skills}
 
