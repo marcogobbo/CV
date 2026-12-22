@@ -199,8 +199,10 @@ def refresh(old, overrides, preprints, api_key):
             needs = [n for n in needs if n != "arxiv"]
         if needs:
             record = crossref(doi) if doi else {}
-            if "author_count" in needs and record.get("author"):
-                paper["author_count"] = len(record["author"])
+            # Crossref lists collaborations as authors too; only people have a family name.
+            people = [a for a in record.get("author", []) if a.get("family")]
+            if "author_count" in needs and people:
+                paper["author_count"] = len(people)
             if "arxiv" in needs:
                 match = find_arxiv(title, record, preprints)
                 if match:
