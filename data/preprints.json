@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Demonstration of a cryogenic, switchable electron source for low-temperature detector calibration",
+    "first_author": "Bennett D.A.",
+    "author_count": 20,
+    "arxiv": "2607.20324",
+    "arxiv_category": "physics.ins-det"
+  },
+  {
+    "title": "Achieving speedup in Dark Matter search experiments with a transmon-based NISQ algorithm",
+    "first_author": "Moretti R.",
+    "author_count": 12,
+    "arxiv": "2603.03157",
+    "arxiv_category": "quant-ph"
+  },
+  {
+    "title": "Qibocal: an open-source framework for calibration of self-hosted quantum devices",
+    "first_author": "Pasquale A.",
+    "author_count": 19,
+    "arxiv": "2410.00101",
+    "arxiv_category": "quant-ph"
+  }
+]

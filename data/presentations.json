@@ -1,0 +1,58 @@
+[
+  {
+    "type": "poster",
+    "event": "Department of Physics Poster Festival by BiCoQ",
+    "city": "Milan",
+    "country": "Italy",
+    "start": "2026-12-09",
+    "end": "2026-12-09"
+  },
+  {
+    "type": "talk",
+    "event": "Superconducting Qubits and Algorithms",
+    "city": "Göteborg",
+    "country": "Sweden",
+    "start": "2026-08-25",
+    "end": "2026-08-28"
+  },
+  {
+    "type": "poster",
+    "event": "Department of Physics Poster Festival by BiCoQ",
+    "city": "Milan",
+    "country": "Italy",
+    "start": "2025-12-09",
+    "end": "2025-12-09"
+  },
+  {
+    "type": "poster",
+    "event": "Superconducting Qubits and Algorithms",
+    "city": "Delft",
+    "country": "The Netherlands",
+    "start": "2025-08-25",
+    "end": "2025-08-28"
+  },
+  {
+    "type": "poster",
+    "event": "Quantum Science Generation",
+    "city": "Trento",
+    "country": "Italy",
+    "start": "2025-05-06",
+    "end": "2025-05-10"
+  },
+  {
+    "type": "talk",
+    "event": "Secondo Congresso Nazionale NQSTI",
+    "city": "Rome",
+    "country": "Italy",
+    "start": "2025-02-05",
+    "end": "2025-02-07"
+  },
+  {
+    "type": "talk",
+    "event": "Quantum Science, Innovation and Technology",
+    "city": "Modica",
+    "country": "Italy",
+    "start": "2024-09-08",
+    "end": "2024-09-13"
+  }
+]

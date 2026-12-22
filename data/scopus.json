@@ -1,0 +1,69 @@
+{
+  "retrieved": "2026-12-22",
+  "metrics": {
+    "documents": 8,
+    "citations": 28,
+    "h_index": 3
+  },
+  "publications": [
+    {
+      "doi": "10.1140/epjp/s13360-026-08330-z",
+      "title": "Demonstration of a cryogenic, switchable electron source for low-temperature detector calibration",
+      "first_author": "Bennett D.A.",
+      "citation": "European Physical Journal Plus, 2026, 141(10), 1176",
+      "date": "2026-10-01",
+      "author_count": 20,
+      "arxiv": "2607.20324",
+      "arxiv_category": "physics.ins-det"
+    },
+    {
+      "doi": "10.1007/JHEP03(2026)215",
+      "title": "Phenomenological modeling of the 163Ho calorimetric electron capture spectrum from the HOLMES experiment",
+      "first_author": "Ahrens F.",
+      "citation": "Journal of High Energy Physics, 2026, 2026(3), 215",
+      "date": "2026-03-01"
+    },
+    {
+      "doi": "10.1393/ncc/i2026-26077-4",
+      "title": "Enhancing axion searches with quantum coincidence in superconducting qubits",
+      "first_author": "Komnang A.S.P.",
+      "citation": "Nuovo Cimento Della Societa Italiana Di Fisica C, 2026, 49(1-2), 77",
+      "date": "2026-01-01"
+    },
+    {
+      "doi": "10.1109/TQE.2025.3633176",
+      "title": "Transmon Qubit Modeling and Characterization for Dark Matter Search",
+      "first_author": "Moretti R.",
+      "citation": "IEEE Transactions on Quantum Engineering, 2026, 7, 3500108",
+      "date": "2026-01-01"
+    },
+    {
+      "doi": "10.1103/s9vl-7n24",
+      "title": "Most Stringent Bound on Electron Neutrino Mass Obtained with a Scalable Low-Temperature Microcalorimeter Array",
+      "first_author": "Alpert B.K.",
+      "citation": "Physical Review Letters, 2025, 135(14), 141801",
+      "date": "2025-10-03"
+    },
+    {
+      "doi": "10.1140/epjc/s10052-025-14814-6",
+      "title": "Impact of embedded 163Ho on the performance of the transition-edge sensor microcalorimeters of the HOLMES experiment",
+      "first_author": "Bennett D.",
+      "citation": "European Physical Journal C, 2025, 85(9), 1087",
+      "date": "2025-09-01"
+    },
+    {
+      "doi": "10.1088/1361-6404/ad4e1e",
+      "title": "A graduate laboratory experiment to set up a photon-counting detector using MKIDs",
+      "first_author": "Campana P.",
+      "citation": "European Journal of Physics, 2024, 45(4), 045802",
+      "date": "2024-07-01"
+    },
+    {
+      "doi": "10.1007/s10909-024-03119-9",
+      "title": "Broadband Parametric Amplification in DARTWARS",
+      "first_author": "Faverzani M.",
+      "citation": "Journal of Low Temperature Physics, 2024, 216(1-2), pp. 156–164",
+      "date": "2024-07-01"
+    }
+  ]
+}
