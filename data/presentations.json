@@ -9,6 +9,14 @@
   },
   {
     "type": "talk",
+    "event": "International Conference on Quantum Technology for High-Energy Physics (QT4HEP 2026)",
+    "city": "Geneve",
+    "country": "Switzerland",
+    "start": "2026-11-23",
+    "end": "2026-11-27"
+  },
+  {
+    "type": "talk",
     "event": "Superconducting Qubits and Algorithms",
     "city": "Göteborg",
     "country": "Sweden",
