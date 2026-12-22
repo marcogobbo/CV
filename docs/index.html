@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>CV editor</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="gate" class="gate">
+    <h1>CV editor</h1>
+    <form id="unlock">
+      <input type="text" name="username" autocomplete="username" value="cv-editor" hidden>
+      <label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+      <button class="primary">Unlock</button>
+    </form>
+    <details id="setup-box">
+      <summary>Set or change the password</summary>
+      <form id="setup">
+        <p>Needs a GitHub fine-grained token for this repository only, with read and write access to Contents and Pull requests. It is encrypted with your password here, then committed to main as <code>docs/access.json</code>.</p>
+        <label>GitHub token <input type="password" name="token" autocomplete="off" required></label>
+        <label>New password (16 characters or more) <input type="password" name="password" autocomplete="new-password" minlength="16" required></label>
+        <label>Repeat password <input type="password" name="repeat" autocomplete="new-password" minlength="16" required></label>
+        <button>Encrypt and save</button>
+      </form>
+    </details>
+    <p id="gate-status" class="status" role="status"></p>
+  </main>
+
+  <div id="editor" hidden>
+    <header>
+      <nav>
+        <button data-tab="presentations" aria-pressed="true">Presentations</button>
+        <button data-tab="awards" aria-pressed="false">Awards</button>
+      </nav>
+      <button id="save" class="primary" disabled>Save and open PR</button>
+    </header>
+    <p id="status" class="status" role="status"></p>
+    <div class="columns">
+      <section>
+        <h2 id="form-title">New presentation</h2>
+        <form id="entry"></form>
+      </section>
+      <section>
+        <h2>Preview</h2>
+        <div id="preview"></div>
+      </section>
+    </div>
+  </div>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

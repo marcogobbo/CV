@@ -1,0 +1,63 @@
+{
+  "10.1007/jhep03(2026)215": {
+    "title": "Phenomenological Modeling of the $^{163}\\mathrm{Ho}$ Calorimetric Electron Capture Spectrum from the HOLMES Experiment",
+    "first_author": "Ahrens F.",
+    "author_count": 48,
+    "citation": "Journal of High Energy Physics, 2026, 2026(3), 215",
+    "date": "2026-03-01",
+    "arxiv": "2507.09240",
+    "arxiv_category": "nucl-ex"
+  },
+  "10.1393/ncc/i2026-26077-4": {
+    "title": "Enhancing axion searches with quantum coincidence in superconducting qubits",
+    "first_author": "Komnang, A.S. Piedjou",
+    "author_count": 19,
+    "citation": "Nuovo Cimento della Societa Italiana di Fisica C, 2026, 49(1-2), 77",
+    "date": "2026-02-01"
+  },
+  "10.1109/tqe.2025.3633176": {
+    "title": "Transmon Qubit Modeling and Characterization for Dark Matter Search",
+    "first_author": "Moretti R.",
+    "author_count": 24,
+    "citation": "IEEE Transactions on Quantum Engineering, 2026, 7, 3500108",
+    "date": "2026-01-01",
+    "arxiv": "2409.05988",
+    "arxiv_category": "quant-ph"
+  },
+  "10.1103/s9vl-7n24": {
+    "title": "Most Stringent Bound on Electron Neutrino Mass Obtained with a Scalable Low-Temperature Microcalorimeter Array",
+    "first_author": "Alpert B.K.",
+    "author_count": 39,
+    "citation": "Physical Review Letters, 2025, 135(14), 141801",
+    "date": "2025-10-01",
+    "arxiv": "2503.19920",
+    "arxiv_category": "hep-ex"
+  },
+  "10.1140/epjc/s10052-025-14814-6": {
+    "title": "Impact of embedded $^{163}\\mathrm{Ho}$ on the performance of the transition-edge sensor microcalorimeters of the HOLMES experiment",
+    "first_author": "Bennet D.",
+    "author_count": 22,
+    "citation": "European Physical Journal C, 2025, 85(9), 1087",
+    "date": "2025-09-01",
+    "arxiv": "2506.13665",
+    "arxiv_category": "physics.ins-det"
+  },
+  "10.1088/1361-6404/ad4e1e": {
+    "title": "A graduate laboratory experiment to set up a photon-counting detector using MKIDs",
+    "first_author": "Campana P.",
+    "author_count": 6,
+    "citation": "European Journal of Physics, 2024, 45(4), 045802",
+    "date": "2024-07-01",
+    "arxiv": "2311.08295",
+    "arxiv_category": "quant-ph"
+  },
+  "10.1007/s10909-024-03119-9": {
+    "title": "Broadband parametric amplification in DARTWARS",
+    "first_author": "Faverzani M.",
+    "author_count": 50,
+    "citation": "Journal of Low Temperature Physics, 2024, 216(1-2), pp. 156–164",
+    "date": "2024-03-01",
+    "arxiv": "2402.12045",
+    "arxiv_category": "quant-ph"
+  }
+}

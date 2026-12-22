@@ -1,0 +1,69 @@
+name: Update CV
+
+on:
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "17 5 1 * *" # 1st of each month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-cv-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  update:
+    # PRs from forks get no secrets and cannot be pushed to.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      PR_BRANCH: ${{ github.head_ref }}
+      BASE_BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+
+      - name: Fetch Scopus and rewrite cv.tex
+        id: data
+        env:
+          SCOPUS_API_KEY: ${{ secrets.SCOPUS_API_KEY }}
+          SCOPUS_INSTTOKEN: ${{ secrets.SCOPUS_INSTTOKEN }}
+        run: python3 scripts/update_cv.py
+
+      - name: Compile the PDF
+        if: github.event_name != 'schedule' || steps.data.outputs.scopus_changed == 'true'
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD:/cv" -w /cv texlive/texlive:TL2023-historic \
+            latexmk -pdf -interaction=nonstopmode -halt-on-error cv.tex
+
+      - name: Commit the result
+        if: github.event_name != 'schedule' || steps.data.outputs.scopus_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER_NAME: Marco Gobbo
+          OWNER_EMAIL: ${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com
+        run: |
+          git config user.name "$OWNER_NAME"
+          git config user.email "$OWNER_EMAIL"
+          git add cv.tex cv.pdf data/scopus.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Update CV"
+          if [ -n "$PR_BRANCH" ]; then
+            git push origin "HEAD:refs/heads/$PR_BRANCH"
+            exit 0
+          fi
+          # Monthly and manual runs: propose the change in a pull request.
+          git push --force origin HEAD:refs/heads/cv-scopus
+          if [ -z "$(gh pr list --head cv-scopus --base "$BASE_BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --head cv-scopus --base "$BASE_BRANCH" \
+              --title "Update Scopus data" --body "New metrics or publications from Scopus."
+          fi
